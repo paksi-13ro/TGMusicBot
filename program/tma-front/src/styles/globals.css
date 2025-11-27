@@ -1,0 +1,104 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+html, body {
+  /* overflow: hidden; */
+  scrollbar-width: none;
+  /* overscroll-behavior: none; */
+}
+
+body {
+  margin: 0;
+  background-color: #101010;
+  padding-top: calc(var(--tg-safe-area-inset-top) + var(--tg-content-safe-area-inset-top));
+padding-right: calc(var(--tg-safe-area-inset-right) + var(--tg-content-safe-area-inset-right));
+padding-bottom: calc(var(--tg-safe-area-inset-bottom) + var(--tg-content-safe-area-inset-bottom));
+padding-left: calc(var(--tg-safe-area-inset-left) + var(--tg-content-safe-area-inset-left));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgb(37 99 235);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgb(37 99 235 .2);
+  border-radius: 10px; 
+}
+
+@media (max-width: 768px) {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 2px; 
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgb(37 99 235); 
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgb(37 99 235 .2); 
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 2px; 
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgb(37 99 235); 
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgb(37 99 235 .2); 
+  }
+}
+
+.play-btn-gradient {
+  background-image: linear-gradient(135deg, #0f4b8f, #3c0b74);
+}
+
+.favorites-container, .vk-container, .popular-container, .search-container, .playlist-container {
+  padding-bottom: 10px;
+}
+
+.favorites-container, .vk-container, .search-container, .playlist-container {
+  min-height: 150px;
+}
+
+.popular-container {
+  height: 250px;
+}
+
+.vk-container, .favorites-container {
+  max-height: calc(100vh - 520px);
+}
+
+.search-container {
+  max-height: calc(100vh - 400px);
+}
+
+.playlist-container {
+  max-height: calc(100vh - 170px);
+  padding-bottom: 40px;
+}
